@@ -26,7 +26,7 @@ Policy from config file: targeted
 ```shell
 # vi /etc/sysconfig/selinux
 ```
-'**SELINUX=enforcing**'로 되어 있는 부분을 '**SELINUX=disabled**'로 변경합니다.
+'**SELINUX=enforcing**'으로 되어 있는 부분을 '**SELINUX=disabled**'로 변경합니다.
 ```shell
 # reboot
 ```
