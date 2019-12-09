@@ -77,4 +77,5 @@ $ mkdir ~/.icons
 
 ## 설정완료
 ![Screenshot from 2019-12-09 15-39-37](https://user-images.githubusercontent.com/58589866/70413397-a85a5700-1a9a-11ea-994e-e2599b70a561.png)  
-설정이 완료된 예시 화면입니다.
+설정이 완료된 예시 화면입니다.  
+(Kimi 테마, Papirus 아이콘 적용)
