@@ -66,9 +66,9 @@ $ sudo vi ~/.zshrc
 ![Screenshot from 2019-12-09 16-42-55](https://user-images.githubusercontent.com/58589866/70421955-34c24500-1aae-11ea-827a-42c37e0e5148.png)  
 
 ```shell
-# git clone https://github.com/powerline/fonts.git --depth=1
-# sh fonts/install.sh
-# rm -rf fonts/
+$ git clone https://github.com/powerline/fonts.git --depth=1
+$ sh fonts/install.sh
+$ rm -rf fonts/
 ```
 [powerline 폰트](https://github.com/powerline/fonts)를 설치합니다.  
 
