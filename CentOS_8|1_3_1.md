@@ -61,7 +61,8 @@ $ mkdir ~/.icons
 ![Screenshot from 2019-12-09 14-23-20](https://user-images.githubusercontent.com/58589866/70412804-100fa280-1a99-11ea-9c54-025a870a6c7b.png)  
 
 `Tweaks`를 실행합니다.  
-`Appearance`->`Themes`->`Icons` 항목을 변경하면 아이콘 테마를 변경할 수 있습니다.
+`Appearance`->`Themes`->`Icons` 항목을 변경하면 아이콘 테마를 변경할 수 있습니다.  
+(마우스 커서 스킨도 .icons 폴더를 활용하여 변경할 수 있습니다.)
 
 ## dash-to-dock_설치
 `Software` 프로그램을 열고 `dash to dock`을 검색합니다.  
