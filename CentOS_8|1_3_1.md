@@ -28,7 +28,8 @@ $ dnf -y install gnome-tweak-tool
 
 Installed:
   gnome-tweaks-3.28.1-1.el8.noarch                                              
-  gnome
+  gnome-shell-extension-user-theme-3.28.1-8.el8.noarch
+```
 
 ## gnome-shell-extension-window-list_제거
 ```shell
