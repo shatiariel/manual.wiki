@@ -1,4 +1,4 @@
-# [CentOS 8](https://github.com/shatiariel/manual/wiki/Home)
+# CentOS 8
 - [설치](https://github.com/shatiariel/manual/wiki/CentOS_8|1_1)
 - [SELinux 해제](https://github.com/shatiariel/manual/wiki/CentOS_8|1_2)
 - 테마 설정 (옵션)
@@ -6,3 +6,8 @@
   - [터미널 변경(bash -> zsh)](https://github.com/shatiariel/manual/wiki/CentOS_8|1_3_2)
 - SAMBA
 - NginX
+
+# vscode
+- [설치](https://github.com/shatiariel/manual/wiki/vscode|1_1)
+- [확장 플러그인](https://github.com/shatiariel/manual/wiki/vscode|1_2)
+  - [Korean Language Pack](https://github.com/shatiariel/manual/wiki/vscode|1_2_1)
