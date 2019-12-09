@@ -5,7 +5,7 @@
   - [설치 USB 만들기](#설치_USB_만들기)(선택)
 - [설치](#설치)
   - [ibus-hangul 설치](#ibus-hangul_설치)(선택)
-
+  - [sudo 권한 설정](#sudo_권한_설정)(선택)
 
 ## 개요:
 `Centos 8` 운영체제 설치 가이드 문서입니다.  
@@ -71,3 +71,47 @@ CentOS 설치시 영문 기준으로 설치하였으므로, 한글 키보드 사
 
 ![설치13](https://user-images.githubusercontent.com/58589866/70402659-7c79aa00-1a77-11ea-8655-b9df39dc5d8e.png)  
 옵션(톱니바퀴) 아이콘을 클릭하여, 한/영키로 사용할 키를 세팅해주세요.
+
+### sudo_권한_설정
+`본 항목은 선택사항입니다.`
+
+```shell
+[user] is not in the sudoers file. This incident will be reported.
+```
+
+`sudoers` 파일에 유저정보가 없다고 나오는 경우, 사용자 정보를 등록해야 sudo 명령어를 사용할 수 있습니다.
+
+```shell
+# find / -name sudoers
+
+find: '/run/user/1000/gvfs': Permission denied
+/etc/sudoers
+...
+```
+find 명령어로 sudoers 파일 위치를 찾아 해당 경로까지 이동합니다.
+```shell
+# cd /etc/
+# ls -al | grep sudoers
+-r--r-----.  1 root root    4328 Dec  9 13:51 sudoers
+drwxr-x---.  2 root root       6 May 12  2019 sudoers
+```
+sudoers 파일은 기본적으로 읽기전용이므로, 수정권한을 임시로 부여하여 수정을 진행해야 합니다.
+```shell
+# chmod 755 sudoers
+# vi sudoers
+```
+문서의 `root    ALL=(ALL)    ALL` 항목 아래에 사용자 정보를 추가해 주세요.
+```vi
+## Allow root to run any commands anywhere
+root    ALL=(ALL)    ALL
+[user]  ALL=(ALL)    ALL
+```
+`:wq` 명령어로 파일을 저장합니다.
+```shell
+# chmod 440 sudoers
+# ls -al | grep sudoers
+-r--r-----.  1 root root    4353 Dec  9 13:51 sudoers
+drwxr-x---.  2 root root       6 May 12  2019 sudoers
+```
+다시 권한을 읽기 전용으로 변경해준 뒤 제대로 적용이 되었는지 확인합니다.  
+이제 [user] 사용자로 sudo 명령어를 사용할 수 있습니다.
