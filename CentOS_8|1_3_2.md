@@ -55,7 +55,7 @@ git이 설치되어 있지 않은 경우에는 git을 선행 설치해주세요.
 
 ### agnoster_테마_설정
 ```shell
-$ sudo vi ~/.zshrc
+$ vi ~/.zshrc
 ```
 
 `ZSH_THEME="robbyrussell"`에서 기본 설정되어 있는 `"robbyrussell"` 테마를 `"agnoster"`로 변경합니다.  
