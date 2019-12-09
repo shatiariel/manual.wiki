@@ -4,7 +4,7 @@
 - 테마 설정 (옵션)
   - [gnome-tweak-tool](https://github.com/shatiariel/manual/wiki/CentOS_8|1_3_1)
   - [터미널 변경(bash -> zsh)](https://github.com/shatiariel/manual/wiki/CentOS_8|1_3_2)
-- SAMBA
+- [SAMBA](https://github.com/shatiariel/manual/wiki/CentOS_8|1_4)
 - NginX
 
 # vscode
