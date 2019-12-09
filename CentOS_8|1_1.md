@@ -13,7 +13,7 @@
 
 ## OS_다운로드
 [CentOS 공식 홈페이지](https://www.centos.org/)에서 CentOS를 다운로드 합니다.  
-본 가이드에서 사용된 CentOS 이미지 파일은 `CentOS-8-x86_64-1905-dvd1.iso` 파일입니다.
+(가이드 작성일 기준으로 최신 CentOS 이미지 파일은 `CentOS-8-x86_64-1905-dvd1.iso` 파일입니다.)
 
 ### 설치_USB_만들기
 `본 항목은 선택사항입니다.`
