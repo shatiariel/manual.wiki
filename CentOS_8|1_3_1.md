@@ -28,6 +28,9 @@ shell 테마 사용 및 기존의 확장 프로그램과 관련된 설정을 제
 ```
 시스템이 재시작 됩니다.
 
+![Screenshot from 2019-12-09 14-23-03](https://user-images.githubusercontent.com/58589866/70412803-0f770c00-1a99-11ea-91eb-fb04c79461c7.png)  
+`Tweaks`(gnome-tweak-tool) 프로그램이 설치된 것을 확인 할 수 있습니다.
+
 ## Gnome_테마_다운로드_및_적용
 [GNOME_LOOK.ORG](https://www.gnome-look.org/browse/cat/135/order/latest/)에서 GTK3 Themes 카테고리를 선택합니다.  
 원하는스킨을 선택하여 다운로드하여 압축을 풀어줍니다.
@@ -38,7 +41,9 @@ $ mkdir ~/.themes
 
 /homr/[user] 경로에 `.themes`폴더를 만들고 다운로드 받은 스킨 폴더를 복사합니다.  
 
-`Tweaks`(gnome-tweak-tool)을 실행합니다.  
+![Screenshot from 2019-12-09 14-23-20](https://user-images.githubusercontent.com/58589866/70412804-100fa280-1a99-11ea-9c54-025a870a6c7b.png)  
+
+`Tweaks`를 실행합니다.  
 `Appearance`->`Themes`->`Applications` 항목을 변경하면 테마를 변경할 수 있습니다.
 
 ## 아이콘_테마_다운로드_및_적용
@@ -49,11 +54,13 @@ $ mkdir ~/.themes
 $ mkdir ~/.icons
 ```
 
-/homr/[user] 경로에 `.icons`폴더를 만들고 다운로드 받은 스킨 폴더를 복사합니다.  
+/homr/[user] 경로에 `.icons`폴더를 만들고 다운로드 받은 아이콘 폴더를 복사합니다.  
 
-`Tweaks`(gnome-tweak-tool)을 실행합니다.  
+![Screenshot from 2019-12-09 14-23-20](https://user-images.githubusercontent.com/58589866/70412804-100fa280-1a99-11ea-9c54-025a870a6c7b.png)  
+
+`Tweaks`를 실행합니다.  
 `Appearance`->`Themes`->`Icons` 항목을 변경하면 아이콘 테마를 변경할 수 있습니다.
 
 ## 설정완료
-
+![Screenshot from 2019-12-09 15-10-25](https://user-images.githubusercontent.com/58589866/70412805-100fa280-1a99-11ea-9cb5-c58bd784c991.png)  
 설정이 완료된 예시 화면입니다.
