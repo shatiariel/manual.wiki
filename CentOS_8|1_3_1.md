@@ -61,6 +61,18 @@ $ mkdir ~/.icons
 `Tweaks`를 실행합니다.  
 `Appearance`->`Themes`->`Icons` 항목을 변경하면 아이콘 테마를 변경할 수 있습니다.
 
+## dash-to-dock_설치
+`Software` 프로그램을 열고 `dash to dock`을 검색합니다.  
+
+![Screenshot from 2019-12-09 15-37-04](https://user-images.githubusercontent.com/58589866/70413395-a85a5700-1a9a-11ea-9567-e0a61820f87b.png)  
+
+확장프로그램을 설치하면 `gnome-tweak-tool`에서 해당 확장기능을 사용할 수 있게 됩니다.
+
+![Screenshot from 2019-12-09 15-37-31](https://user-images.githubusercontent.com/58589866/70413396-a85a5700-1a9a-11ea-99cb-bb9218d5f173.png)  
+
+`Tweaks` 프로그램에서 `Extensions`->`Dash to dock`을 활성화 합니다.  
+톱니바퀴 아이콘을 눌러 원하는대로 설정을 마무리 합니다.
+
 ## 설정완료
-![Screenshot from 2019-12-09 15-10-25](https://user-images.githubusercontent.com/58589866/70412805-100fa280-1a99-11ea-9cb5-c58bd784c991.png)  
+![Screenshot from 2019-12-09 15-39-37](https://user-images.githubusercontent.com/58589866/70413397-a85a5700-1a9a-11ea-994e-e2599b70a561.png)  
 설정이 완료된 예시 화면입니다.
