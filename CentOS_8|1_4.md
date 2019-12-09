@@ -103,10 +103,10 @@ $ sudo chmod 777 Shared
 ## 시작_및_자동시작_등록
 
 ```shell
-systemctl start smb
-systemctl enable smb
-systemctl start nmb
-systemctl enable nmb
+# systemctl start smb
+# systemctl enable smb
+# systemctl start nmb
+# systemctl enable nmb
 ```
 
 윈도우에서 `win+r`키를 눌러 실행창에 `\\[centos_ip주소]` 혹은 `\\[netbiosName]`을 입력하여 공유폴더에 접근할 수 있습니다.
