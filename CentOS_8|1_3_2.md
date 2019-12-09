@@ -46,7 +46,7 @@ Shell changed.
 $ sh -c "$(wget https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh -O -)"
 ```
 
-혹시라도 git이 설치되어 있지 않은 경우에는 git을 선행 설치해주세요.
+git이 설치되어 있지 않은 경우에는 git을 선행 설치해주세요.
 ```shell
 # dnf -y install git
 ```
@@ -66,9 +66,11 @@ $ sudo vi ~/.zshrc
 ![Screenshot from 2019-12-09 16-42-55](https://user-images.githubusercontent.com/58589866/70421955-34c24500-1aae-11ea-827a-42c37e0e5148.png)  
 
 ```shell
-# sudo dnf install powerline-fonts
+# git clone https://github.com/powerline/fonts.git --depth=1
+# sh fonts/install.sh
+# rm -rf fonts/
 ```
-`powerline` 폰트를 설치합니다.  
+[powerline 폰트](https://github.com/powerline/fonts)를 설치합니다.  
 
 터미널 프로그램의 설정으로 이동합니다.  
 
