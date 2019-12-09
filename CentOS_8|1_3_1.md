@@ -5,6 +5,8 @@
   - [gnome-shell-extension-window-list 제거](#gnome-shell-extension-window-list_제거)
 - [Gnome 테마 다운로드 및 적용](#Gnome_테마_다운로드_및_적용)
 - [아이콘 테마 다운로드 및 적용](#아이콘_테마_다운로드_및_적용)
+- [dash-to-dock 설치](#dash-to-dock_설치)
+- [설정완료](#설정완료)
 
 ## 개요:
 `Centos 8` 운영체제에서 `gnome-tweak-tool` 설치 및 테마 설정을 위한 가이드 문서입니다.
