@@ -5,6 +5,7 @@
   - [gnome-tweak-tool](https://github.com/shatiariel/manual/wiki/CentOS_8|1_3_1)
   - [터미널 변경(bash -> zsh)](https://github.com/shatiariel/manual/wiki/CentOS_8|1_3_2)
 - [SAMBA](https://github.com/shatiariel/manual/wiki/CentOS_8|1_4)
+- [Node.js](https://github.com/shatiariel/manual/wiki/CentOS_8|1_5)
 - NginX
 
 # vscode
