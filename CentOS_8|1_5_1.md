@@ -60,4 +60,6 @@ $ npm start
 
 npm start 명령으로 서버를 실행합니다.
 
+![Screenshot from 2019-12-10 12-52-11](https://user-images.githubusercontent.com/58589866/70493767-232f7a80-1b4c-11ea-801d-7bbb17751efc.png)  
+
 인터넷 브라우저로 `[ip주소]:3000` 접속시 Express 기본 페이지가 출력됩니다.
