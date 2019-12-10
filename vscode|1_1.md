@@ -10,5 +10,6 @@
 [Visual Studio Code 공식 홈페이지](https://code.visualstudio.com/#alt-downloads)에서 운영체제에 맞는 설치파일을 다운로드 합니다.  
 설치파일을 실행하여 설치를 진행합니다.  
 
+![Screenshot from 2019-12-10 14-02-05](https://user-images.githubusercontent.com/58589866/70497221-cb960c80-1b55-11ea-9895-0ca83c413570.png)
 
-
+설치가 완료 되었습니다.
