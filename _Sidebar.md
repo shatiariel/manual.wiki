@@ -12,5 +12,5 @@
 
 # vscode
 - [설치](https://github.com/shatiariel/manual/wiki/vscode|1_1)
-- [확장 플러그인](https://github.com/shatiariel/manual/wiki/vscode|1_2)
+- 확장 플러그인 (옵션)
   - [Korean Language Pack](https://github.com/shatiariel/manual/wiki/vscode|1_2_1)
