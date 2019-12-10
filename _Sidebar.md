@@ -6,6 +6,7 @@
   - [터미널 변경(bash -> zsh)](https://github.com/shatiariel/manual/wiki/CentOS_8|1_3_2)
 - [SAMBA](https://github.com/shatiariel/manual/wiki/CentOS_8|1_4)
 - [Node.js](https://github.com/shatiariel/manual/wiki/CentOS_8|1_5)
+  - [express](https://github.com/shatiariel/manual/wiki/CentOS_8|1_5_1)
 - NginX
 
 # vscode
