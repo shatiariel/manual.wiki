@@ -94,7 +94,7 @@ $ sudo chmod 777 Shared
         public = yes
         writable = yes
         write list = [user]
-        cresate mask = 0777
+        create mask = 0777
         directory mask = 0777
 ```
 
