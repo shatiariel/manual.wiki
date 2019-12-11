@@ -12,7 +12,7 @@
 
 ### SELinux_모드_확인
 ```shell
-# status 
+# sestatus 
 
 SELinux status: enabled
 SELinuxfs mount: /selinux
