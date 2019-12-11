@@ -7,12 +7,12 @@
 - [서버 실행](#서버_실행)
 
 ## 개요:
-`express`를 활용해 `Node.js` 웹 서버 구동 가이드 문서입니다.
+`express` 프레임워크를 활용한 `Node.js` 웹 서버 구동 가이드 문서입니다.
 
 ## express
 
 Node.js 웹 서버 구동을 위하여 본 가이드에서는 `express`를 활용합니다.  
-express는 Node.js로 서버 제작시, 불편함을 줄이고 편의기능을 추가한 웹 서버 프레임워크입니다.
+express는 Node.js로 서버 제작시 발생하는 불편함을 줄이고, 편의기능을 추가한 웹 서버 프레임워크입니다.
 
 ### express-generator_설치
 
