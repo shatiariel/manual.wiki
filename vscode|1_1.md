@@ -9,10 +9,7 @@
 
 ## vscode
 
-`vscode(Visual Studio Code)`는 마이크로소프트에서 제공하는 텍스트 편집 에디터입니다.  
-
-Node.js를 활용하여, Electron 기반으로 제작되었습니다.  
-가볍고, 확장플러그인을 지원하여 자신에게 알맞는 환경을 구성할 수 있다는 장점이 있습니다.
+`vscode(Visual Studio Code)`는 마이크로소프트에서 제공하는 텍스트 편집 에디터입니다.
 
 
 ## 설치
