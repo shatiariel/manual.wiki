@@ -6,6 +6,7 @@
   - [버전 확인](#버전_확인)
   - [Node.js, npm 업데이트](#node_npm_업데이트)
 - [테스트](#테스트)
+- [http 모듈로 웹서버 만들기](#http_모듈로_웹서버_만들기)
 
 ## 개요:
 `Centos 8` 운영체제 `Node.js` 설치 가이드 문서입니다.
@@ -63,3 +64,37 @@ undefined
 ```
 
 종료는 `ctrl+c`를 두번눌러 진행합니다.
+
+## http_모듈로_웹서버_만들기
+
+```shell
+$ vi nodeTestServer.js
+```
+
+vi 편집기로 `nodeTestServer.js` 파일을 생성합니다.
+
+```javascript
+const http = require('http');
+const webServerPort = 3000;
+
+http.createServer((req, res) => {
+    res.write('<h1>Node.js Test!!</h1>');
+    res.end('Hello Node.js!');
+}).listen(webServerPort, () => {
+    console.log(`${webServerPort}번 포트에서 서버 대기 중입니다.`);
+});
+```
+
+nodeTestServer.js 파일 내용을 작성합니다.  
+자바스크립트 문법은 `es6`를 사용하였습니다.  
+`:wq`로 내용을 저장합니다.
+
+```shell
+$ node nodeTestServer.js
+3000번 포트에서 서버 대기 중입니다.
+```
+
+node 명령어로 js파일을 실행합니다.  
+인터넷 브라우저로 `localhost:3000`에 접속하여 구동된 서버를 확인할 수 있습니다.
+
+터미널에서 `ctrl+c`를 눌러 서버를 종료합니다.
