@@ -7,8 +7,8 @@
 - [SAMBA](https://github.com/shatiariel/manual/wiki/CentOS_8|1_4)
 - [Node.js](https://github.com/shatiariel/manual/wiki/CentOS_8|1_5)
   - [express](https://github.com/shatiariel/manual/wiki/CentOS_8|1_5_1)
-  - [nodemon](https://github.com/shatiariel/manual/wiki/CentOS_8|1_5_2)
-  - [express 기본 구조](https://github.com/shatiariel/manual/wiki/CentOS_8|1_5_3)
+  - [express 기본 구조](https://github.com/shatiariel/manual/wiki/CentOS_8|1_5_2)
+  - [nodemon](https://github.com/shatiariel/manual/wiki/CentOS_8|1_5_3)
 - NginX
 
 # vscode
