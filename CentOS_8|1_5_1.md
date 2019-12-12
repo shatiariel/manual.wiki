@@ -96,9 +96,26 @@ $ vim package.json
 `:wq`로 저장한 뒤 `npm start` 명령으로 서버를 실행합니다.
 
 ```shell
+$ npm start       
 
+> testnodeweb@0.0.0 start /home/shatiariel/Dev/nodejs/testNodeWeb
+> nodemon ./bin/www
+
+[nodemon] 2.0.2
+[nodemon] to restart at any time, enter `rs`
+[nodemon] watching dir(s): *.*
+[nodemon] watching extensions: js,mjs,json
+[nodemon] starting `node ./bin/www`
 ```
 
+![Screenshot from 2019-12-12 12-46-07](https://user-images.githubusercontent.com/58589866/70681136-ae8c4580-1cdd-11ea-8ea4-3bcb03651bad.png)
 
-다른 터미널에서 route폴더 안의 index.js 파일을 수정하고 저장한 결과,  
+다른 터미널에서 `routes`폴더 안의 `index.js` 파일을 수정하고 저장한 결과,  
 변경사항을 감지하여 자동으로 서버에 반영(재시작)됨을 확인할 수 있습니다.
+
+```shell
+[nodemon] restarting due to changes...
+[nodemon] starting `node ./bin/www`
+GET / 200 1199.066 ms - 170
+GET /stylesheets/style.css 304 17.114 ms - -
+```
