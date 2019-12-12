@@ -13,6 +13,11 @@
 
 ## Node.js
 
+`Node.js`는 `C++`로 구현 된 `V8 engine`의 서버사이드 프로그래밍 어플리케이션입니다.  
+이벤트 처리 방식(Evnet-Driven)으로, 비동기로 동작 합니다.
+
+Node.js를 사용하면 `front-end`와 `back-end`에서 같은 javascript 언어를 사용하여 프로그래밍을 할 수 있다는 장점이 있습니다.
+
 ### 설치
 
 ```shell
