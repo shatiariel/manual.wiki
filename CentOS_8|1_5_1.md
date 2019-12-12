@@ -5,6 +5,7 @@
   - [express-generator 설치](#express-generator_설치)
 - [프로젝트 생성](#프로젝트_생성)
 - [서버 실행](#서버_실행)
+- [nodemon](#nodemon)
 
 ## 개요:
 `express` 프레임워크를 활용한 `Node.js` 웹 서버 구동 가이드 문서입니다.
@@ -63,3 +64,41 @@ npm start 명령으로 서버를 실행합니다.
 ![Screenshot from 2019-12-10 12-52-11](https://user-images.githubusercontent.com/58589866/70493767-232f7a80-1b4c-11ea-801d-7bbb17751efc.png)  
 
 인터넷 브라우저로 `[ip주소]:3000` 접속시 Express 기본 페이지가 출력됩니다.
+
+## nodemon
+
+js 파일 수정시 서버를 매번 재시작 하는 번거로움을 해결하기 위해 nodemon을 활용할 수 있습니다.
+
+```shell
+$ sudo npm i -g nodemon
+```
+
+nodemon으로 프로젝트를 실행하기 위하여 프로젝트 폴더 안의 `package.json` 파일을 수정합니다.
+
+```shell
+$ vim package.json
+```
+
+```
+  "scripts": {
+    "start": "node ./bin/www"
+  },
+```
+
+부분의 node를 nodemon으로 변경해주세요.
+
+```
+  "scripts": {
+    "start": "node ./bin/www"
+  },
+```
+
+`:wq`로 저장한 뒤 `npm start` 명령으로 서버를 실행합니다.
+
+```shell
+
+```
+
+
+다른 터미널에서 route폴더 안의 index.js 파일을 수정하고 저장한 결과,  
+변경사항을 감지하여 자동으로 서버에 반영(재시작)됨을 확인할 수 있습니다.
