@@ -4,7 +4,7 @@
 - [설치](#설치)
   - [docker-compose](#docker-compose)
 
-## 개요:
+## 개요
 `Centos 8` 운영체제에서 `Docker` 사용을 위한 가이드 문서입니다.
 
 ## 설치
