@@ -3,7 +3,7 @@
 - [개요](#개요)
 - [Cockpit](#Cockpit)
 - [설치](#설치)
-  - [docker-compose](#docker-compose)
+- [접속확인](#접속확인)
 
 ## 개요
 `Centos 8` 운영체제에서 `Cockpit` 사용을 위한 가이드 문서입니다.
@@ -72,3 +72,11 @@ services 부분에 cockpit 서비스가 등록되어 있는 경우 따로 설정
 # firewall-cmd --permanent --add-service=cockpit
 # firewall-cmd --reload
 ```
+
+## 접속확인
+
+![Screenshot from 2019-12-17 17-59-08](https://user-images.githubusercontent.com/58589866/70980736-19cb8280-20f7-11ea-8f69-74ac9e1423d5.png)
+
+웹 브라우저에서 `http://[ip주소]:9090`으로 접속하여 로그인 후 시스템을 관리할 수 있습니다.
+
+![Screenshot from 2019-12-17 17-59-46](https://user-images.githubusercontent.com/58589866/70980845-54cdb600-20f7-11ea-889b-5f92a49bf176.png)
