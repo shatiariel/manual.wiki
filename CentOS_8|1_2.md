@@ -5,7 +5,7 @@
   - [SELinux 모드 확인](#SELinux_모드_확인)
   - [SELinux 해제](#SELinux_해제)
 
-## 개요:
+## 개요
 `Centos 8` 운영체제에서 `SELinux` 사용을 중단하기 위한 가이드 문서입니다.
 
 ## SELinux
