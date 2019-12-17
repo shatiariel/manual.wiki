@@ -62,5 +62,3 @@ xrendr 명령어를 사용해 현재 사용중인 디스플레이와 설정할 �
 ![Screenshot from 2019-12-17 10-22-16](https://user-images.githubusercontent.com/58589866/70987132-a465af00-2102-11ea-8de8-3a281e5b1eb4.png)
 
 해당 해상도가 디스플레이 옵션에 생성된 것을 확인할 수 있습니다.  
-
-화면비의 경우 `~/.config/monitors.xml` 파일의 `scale` 항목을 변경해주시면 됩니다.
