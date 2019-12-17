@@ -5,6 +5,7 @@
   - [gnome-tweak-tool](https://github.com/shatiariel/manual/wiki/CentOS_8|1_3_1)
   - [터미널 변경(bash -> zsh)](https://github.com/shatiariel/manual/wiki/CentOS_8|1_3_2)
 - [SAMBA](https://github.com/shatiariel/manual/wiki/CentOS_8|1_4)
+- [Cockpit](https://github.com/shatiariel/manual/wiki/CentOS_8|1_7)
 - [Node.js](https://github.com/shatiariel/manual/wiki/CentOS_8|1_5)
   - [express](https://github.com/shatiariel/manual/wiki/CentOS_8|1_5_1)
   - [express 기본 구조](https://github.com/shatiariel/manual/wiki/CentOS_8|1_5_2)
