@@ -8,7 +8,7 @@
 - [dash-to-dock 설치](#dash-to-dock_설치)
 - [설정완료](#설정완료)
 
-## 개요:
+## 개요
 `Centos 8` 운영체제에서 `gnome-tweak-tool` 설치 및 테마 설정을 위한 가이드 문서입니다.
 
 ## gnome-tweak-tool_설치
