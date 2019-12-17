@@ -4,6 +4,7 @@
 - 테마 설정 (옵션)
   - [gnome-tweak-tool](https://github.com/shatiariel/manual/wiki/CentOS_8|1_3_1)
   - [터미널 변경(bash -> zsh)](https://github.com/shatiariel/manual/wiki/CentOS_8|1_3_2)
+  - [neovim](https://github.com/shatiariel/manual/wiki/CentOS_8|1_3_4)
   - [사용자 지정 해상도](https://github.com/shatiariel/manual/wiki/CentOS_8|1_3_3)
 - [SAMBA](https://github.com/shatiariel/manual/wiki/CentOS_8|1_4)
 - [Cockpit](https://github.com/shatiariel/manual/wiki/CentOS_8|1_7)
